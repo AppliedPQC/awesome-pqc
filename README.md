@@ -284,6 +284,7 @@ part is not the scan but trusting its gaps.
   - [`test_kat.sage`](https://github.com/AppliedPQC/AppliedPQC/blob/main/sage/test_kat.sage) — the known-answer test runner, and [`fetch_vectors.sh`](https://github.com/AppliedPQC/AppliedPQC/blob/main/sage/fetch_vectors.sh) to download the vectors. [Notes on the approach](https://github.com/AppliedPQC/AppliedPQC/blob/main/sage/README.md).
 - [PQCrypto conference](https://pqcrypto.org/) — the field's main venue; the site also hosts a long-running bibliography.
 - [Open Quantum Safe](https://openquantumsafe.org/) — project documentation, and a good map of what is implementable today.
+- [Post-Quantum Cryptography: What It Is and What to Do Now](https://postquantumcryptography.site/) — a dated, primary-sourced summary of the December 2026 NSA, ONCD/CISA and industry statements and what they mean for deployed ML-KEM and ML-DSA, plus a migration checklist; the page to send non-specialists who ask about the headlines.
 
 ## Other curated lists
 
