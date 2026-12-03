@@ -285,6 +285,7 @@ part is not the scan but trusting its gaps.
 - [PQCrypto conference](https://pqcrypto.org/) — the field's main venue; the site also hosts a long-running bibliography.
 - [Open Quantum Safe](https://openquantumsafe.org/) — project documentation, and a good map of what is implementable today.
 - [Post-Quantum Cryptography: What It Is and What to Do Now](https://postquantumcryptography.site/) — a dated, primary-sourced summary of the December 2026 NSA, ONCD/CISA and industry statements and what they mean for deployed ML-KEM and ML-DSA, plus a migration checklist; the page to send non-specialists who ask about the headlines.
+- [Bitcoin vs Ethereum: quantum roadmaps compared (DeFi Due Diligence)](https://defi-due-diligence.com/blog/bitcoin-vs-ethereum-quantum-roadmaps/) — puts the Bitcoin and Ethereum rows of the Blockchain and consensus section side by side (signature at risk, main proposals, status, target dates), with the source and the as-of date given for each cell; a dated explainer for readers who want the comparison in one table.
 
 ## Other curated lists
 
