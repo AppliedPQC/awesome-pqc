@@ -290,6 +290,7 @@ part is not the scan but trusting its gaps.
 - [Post-Quantum Cryptography: What It Is and What to Do Now](https://postquantumcryptography.site/) — a dated, primary-sourced summary of the December 2026 NSA, ONCD/CISA and industry statements and what they mean for deployed ML-KEM and ML-DSA, plus a migration checklist; the page to send non-specialists who ask about the headlines.
 - [Bitcoin vs Ethereum: quantum roadmaps compared (DeFi Due Diligence)](https://defi-due-diligence.com/blog/bitcoin-vs-ethereum-quantum-roadmaps/) — puts the Bitcoin and Ethereum rows of the Blockchain and consensus section side by side (signature at risk, main proposals, status, target dates), with the source and the as-of date given for each cell; a dated explainer for readers who want the comparison in one table.
 
+- **[PQC Deprecation Timeline](https://github.com/gfopcadmin-ops/pqc-deprecation-timeline)** ([JSON](https://github.com/gfopcadmin-ops/pqc-deprecation-timeline/blob/main/data/deprecations.json), [CSV](https://github.com/gfopcadmin-ops/pqc-deprecation-timeline/blob/main/data/deprecations.csv)) — machine-readable NIST IR 8547 timeline: per-algorithm deprecation and disallowance years for RSA, ECDSA, EdDSA, DH and MQV with their FIPS 203/204/205 replacements, so migration planning can be scripted instead of read off a PDF.
 ## Other curated lists
 
 Credit where due, and useful when this list is too narrow:
