@@ -300,6 +300,7 @@ part is not the scan but trusting its gaps.
 - [Open Quantum Safe](https://openquantumsafe.org/) — project documentation, and a good map of what is implementable today.
 - [Post-Quantum Cryptography: What It Is and What to Do Now](https://postquantumcryptography.site/) — a dated, sourced summary of the December 2026 NSA, ONCD/CISA and industry statements and what they mean for deployed ML-KEM and ML-DSA, plus a migration checklist; the page to send non-specialists who ask about the headlines.
 - [Bitcoin vs Ethereum: quantum roadmaps compared (DeFi Due Diligence)](https://defi-due-diligence.com/blog/bitcoin-vs-ethereum-quantum-roadmaps/) — puts the Bitcoin and Ethereum rows of the Blockchain and consensus section side by side (signature at risk, main proposals, status, target dates), with sources in most cells and a dated source list; a dated explainer for readers who want the comparison in one table.
+- [Quantum-resistant blockchains compared: what is live (DeFi Due Diligence)](https://defi-due-diligence.com/blog/quantum-resistant-blockchains-compared/) — a dated table of which chains run post-quantum signatures on mainnet today (Algorand, QRL) and which only have testnets, drafts or plans (Solana, Sui, Aptos, Ethereum, Bitcoin), with a source per row and a note when a claim is the issuer's own; useful for separating what is live from what is planned.
 
 ## Other curated lists
 
