@@ -331,6 +331,7 @@ Credit where due, and useful when this list is too narrow:
 - [`bro256/Awesome-PQC-Resources`](https://github.com/bro256/Awesome-PQC-Resources) — strong on migration guides and NIST and IETF documents.
 - [`QuantumVillage/awesome-quantum-security`](https://github.com/QuantumVillage/awesome-quantum-security) — wider quantum-and-security scope.
 - [`qosf/awesome-quantum-software`](https://github.com/qosf/awesome-quantum-software) — quantum *computing* software, the adjacent field.
+- [`QuantumGenieAI/awesome-pqc-migration`](https://github.com/QuantumGenieAI/awesome-pqc-migration) - a short reading list ordered as a migration path, from a first cryptographic inventory to a local hybrid TLS pilot, with a machine-readable catalogue and a search script that runs offline. Useful when you need the next practical step instead of the whole landscape.
 
 ## Verification
 
