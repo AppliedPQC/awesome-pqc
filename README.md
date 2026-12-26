@@ -99,6 +99,7 @@ The part most implementers underestimate. An implementation is not correct becau
 - [Falcon round-3 KATs](https://falcon-sign.info/) — the submission package ships `KAT/falcon{512,1024}-KAT.rsp`. FIPS 206 is unpublished; these test round-3 Falcon, which FN-DSA is expected to change.
 - [`mupq/pqm4`](https://github.com/mupq/pqm4) — PQC on Cortex-M4, with testing and benchmarking harnesses.
 - [`Gadriel-ai/gadriel-vulnerable-cbom`](https://github.com/Gadriel-ai/gadriel-vulnerable-cbom) — a vulnerable-by-design corpus of synthetic keys, certificates, protocol and config settings and dependencies, with published ground truth, for scoring whether a tool builds an accurate CycloneDX CBOM from a checkout. MIT-licensed and organized by difficulty tier.
+- [`nihat99/mldsa-fips204-difftest`](https://github.com/nihat99/mldsa-fips204-difftest) — Compares two independent pure-Rust FIPS 204 implementations (RustCrypto `ml-dsa` and `fips204`) for byte-identical deterministic key generation and signing, and checks that both reject the same 102 Wycheproof-style non-canonical ML-DSA-44/65/87 vectors.
 
 ## Reference implementations
 
